@@ -103,3 +103,21 @@ Ouvrir ensuite http://localhost:3000.
 ## Contributions et décisions
 
 Toute évolution doit préserver le périmètre Ali-Sabieh, la traçabilité, la qualité des données, la séparation des rôles et la distinction entre prototype et système opérationnel.
+
+
+## Modules de démonstration accessibles
+
+- [Registre régional des projets](/projects) — création, consultation, modification, filtres et export CSV.
+- [Planification opérationnelle](/planning) — activités, responsables, échéances, livrables et suivi indicatif.
+
+Ces deux modules fonctionnent actuellement avec un état temporaire dans le navigateur. Ils ne sont pas connectés à Supabase et ne doivent pas recevoir de données administratives réelles.
+
+## Référentiel de mise en œuvre
+
+- [Cahier des charges](docs/CAHIER-DES-CHARGES.md)
+- [Référentiel fonctionnel V1 et critères d'acceptation](docs/REFERENTIEL-FONCTIONNEL-V1.md)
+- [Étude comparative de projets GitHub](docs/ETUDE-COMPARATIVE-PROJETS-GITHUB.md)
+- [Feuille de route sur 12 semaines](docs/ROADMAP.md)
+- [Gouvernance des données](docs/GOUVERNANCE-DES-DONNEES.md)
+- [Modèle de données](docs/MODELE-DE-DONNEES.md)
+- [Plan de tests](docs/PLAN-DE-TESTS.md)
