@@ -87,3 +87,12 @@ La migration supabase/migrations/001_initial_schema.sql propose un premier sché
 Champs conceptuels recommandés : identifiant, projet associé, nature (risque ou contrainte), catégorie, description factuelle, probabilité (1–5, nullable), impact (1–5, nullable), score indicatif calculé uniquement si les deux valeurs sont connues, mesures de prévention/réduction, mesure de repli/correction, responsable, échéance, état de traitement, source, référence justificative, date de mise à jour et historique des changements.
 
 Le score P × I est un outil de priorisation et non une mesure absolue. Les seuils faible/modéré/élevé/critique doivent être définis avec les acteurs au cours du diagnostic. Une absence d'évaluation reste inconnue et ne vaut pas zéro. Une contrainte existante doit être décrite comme un fait observé, sans la qualifier automatiquement de risque.
+
+
+## 9. Modèle détaillé des indicateurs et observations
+
+**Indicateur :** identifiant, code unique, intitulé, définition opérationnelle, axe et objectif stratégique, niveau de résultat (intrant, activité, produit, effet, impact), unité, sens d'évolution, valeur de référence et date, cible et échéance, méthode/formule, désagrégations, fréquence, responsable, source attendue.
+
+**Observation d'indicateur :** identifiant, indicateur associé, valeur numérique nullable, période de référence, date d'observation, source, référence justificative, commentaire/limite méthodologique, état de traitement, auteur et horodatage dans la cible technique.
+
+Une définition peut comporter plusieurs observations. Une nouvelle observation ne remplace pas les précédentes. Une valeur inconnue reste NULL. La progression vers une cible n'est calculée que si la référence, la cible et l'observation sont disponibles, les unités et périodes sont comparables, le sens d'évolution est explicite et la cible diffère de la référence. Les valeurs hors plage attendue sont signalées pour examen et ne sont pas corrigées automatiquement. Les exemples de prototype ne sont pas des indicateurs officiels ni des valeurs observées dans la région.
