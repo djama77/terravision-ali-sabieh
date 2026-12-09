@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import Link from "next/link";
 import { Activity, ArrowDownToLine, BarChart3, Bell, BriefcaseBusiness, CalendarDays, CheckCircle2, ChevronDown, CircleAlert, ClipboardList, FileText, FolderKanban, LayoutDashboard, MapPinned, Plus, Search, Settings2, ShieldCheck, Wallet } from "lucide-react";
 
 type Project = { id: string; name: string; sector: string; locality: string; status: string; progress: number; budget: number | null; spent: number | null; lead: string };
@@ -31,13 +32,13 @@ export default function Home() {
     <aside className="sidebar">
       <div className="brand"><div className="brand-mark">T</div><div><strong>TERRAVISION</strong><span>ALI-SABIEH · DJIBOUTI</span></div></div>
       <div className="side-label">ESPACE RÉGIONAL</div>
-      <nav>{nav.map(item => <button key={item.label} onClick={() => setActive(item.label)} className={active === item.label ? "nav-item active" : "nav-item"}><item.icon size={18}/>{item.label}</button>)}</nav>
+      <nav>{nav.map(item => {item.label === "Projets" ? <Link key={item.label} href="/projects" className="nav-item"><item.icon size={18}/>{item.label}</Link> : <button key={item.label} onClick={() => setActive(item.label)} className={active === item.label ? "nav-item active" : "nav-item"}><item.icon size={18}/>{item.label}</button>})}</nav>
       <div className="sidebar-bottom"><div className="user-avatar">AR</div><div className="user-meta"><b>Administrateur régional</b><span>Accès démonstration</span></div><Settings2 size={17}/></div>
     </aside>
     <section className="main">
       <header className="topbar"><div className="breadcrumb">Région d'Ali-Sabieh <span>/</span> {active}</div><div className="top-actions"><span className="demo-pill">MODE DÉMONSTRATION</span><button className="icon-btn" aria-label="Notifications"><Bell size={18}/></button><div className="profile">AR</div></div></header>
       <div className="content">
-        <div className="page-heading"><div><div className="eyebrow">PILOTAGE DU DÉVELOPPEMENT RÉGIONAL</div><h1>{active}</h1><p>Suivez les projets, les ressources et les résultats de la région en un seul endroit.</p></div><button className="primary-btn"><Plus size={17}/> Nouveau projet</button></div>
+        <div className="page-heading"><div><div className="eyebrow">PILOTAGE DU DÉVELOPPEMENT RÉGIONAL</div><h1>{active}</h1><p>Suivez les projets, les ressources et les résultats de la région en un seul endroit.</p></div><Link href="/projects" className="primary-btn"><Plus size={17}/> Nouveau projet</Link></div>
         <div className="notice"><CircleAlert size={17}/><span><b>Données fictives de démonstration.</b> Les chiffres affichés servent à illustrer le prototype et ne décrivent pas la situation réelle de la région.</span></div>
         <div className="metrics">
           <Metric icon={<BriefcaseBusiness/>} label="Projets enregistrés" value="04" note="Jeu de démonstration"/>
