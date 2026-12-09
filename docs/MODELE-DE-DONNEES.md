@@ -1,0 +1,80 @@
+# Modèle conceptuel des données
+
+## 1. Objectif
+
+Ce document décrit les principales entités nécessaires au pilotage du portefeuille régional. Il sert de référence pour la migration PostgreSQL initiale et devra être ajusté après validation des besoins et du dictionnaire de données.
+
+## 2. Entités principales
+
+| Entité | Rôle | Relations principales |
+|---|---|---|
+| Institutions | Services, ministères, agences et partenaires | Porteurs, contributeurs ou financeurs |
+| Profils utilisateurs | Comptes et rôles applicatifs | Rattachés à une institution |
+| Projets | Portefeuille régional | Institution porteuse, activités, suivis, indicateurs |
+| Localisations | Sites ou localités d'intervention | Rattachées aux projets |
+| Activités | Décomposition opérationnelle | Rattachées à un projet |
+| Jalons | Échéances et livrables clés | Rattachés à un projet ou une activité |
+| Suivis physiques | Réalisations observées à une date | Projet ou activité |
+| Suivis financiers | Budget, financement, engagement, décaissement, dépense | Projet et période |
+| Indicateurs | Définitions et méthodes de mesure | Projet ou programme |
+| Observations d'indicateurs | Valeurs mesurées à une période | Indicateur et source |
+| Risques | Contraintes et mesures de réponse | Projet |
+| Réunions | Coordination institutionnelle | Participants et actions |
+| Actions de coordination | Décisions à exécuter | Réunion, responsable |
+| Documents | Références documentaires et justificatifs | Projet ou enregistrement métier |
+| Journal d'audit | Historique des opérations | Utilisateur et objet concerné |
+
+## 3. Relations conceptuelles
+
+- Une institution peut porter plusieurs projets.
+- Un projet peut comporter plusieurs localisations, activités, indicateurs, risques et suivis.
+- Une activité peut comporter plusieurs jalons et mises à jour physiques.
+- Un indicateur peut comporter plusieurs observations datées.
+- Une réunion peut produire plusieurs décisions et actions.
+- Chaque mise à jour métier doit conserver sa source, sa période, son auteur et son statut de validation.
+
+## 4. Champs essentiels d'une fiche projet
+
+- identifiant unique ;
+- titre et résumé ;
+- justification et objectif ;
+- axe et objectif stratégique de rattachement ;
+- secteur et sous-secteur ;
+- institution porteuse et partenaires ;
+- localité(s) et coordonnées, si disponibles ;
+- dates prévues et dates réelles ;
+- budget estimatif, financement sécurisé et devise ;
+- bénéficiaires prévus et réalisés, si mesurés ;
+- statut opérationnel ;
+- source de l'information et date de dernière actualisation ;
+- statut de validation.
+
+## 5. Règles de modélisation
+
+1. Utiliser des identifiants techniques stables et des codes métier lisibles.
+2. Stocker les montants en type numérique décimal, jamais en texte.
+3. Stocker les dates de suivi avec une période de référence explicite.
+4. Conserver les valeurs inconnues à NULL et les expliquer dans l'interface.
+5. Ne pas écraser l'historique des observations périodiques.
+6. Distinguer budget initial, budget révisé, financement mobilisé, engagement, décaissement et dépense.
+7. Stocker les coordonnées en latitude/longitude seulement si leur source et leur précision sont connues.
+8. Ne pas confondre réalisation physique, dépense et résultat de développement.
+
+## 6. Indicateurs : dictionnaire minimal
+
+Chaque indicateur doit documenter :
+- code et intitulé ;
+- définition opérationnelle ;
+- niveau (intrant, activité, produit, effet ou impact) ;
+- unité de mesure ;
+- désagrégations pertinentes ;
+- valeur de référence et date ;
+- cible et échéance ;
+- méthode de calcul ;
+- source et fréquence ;
+- responsable de production ;
+- limites méthodologiques.
+
+## 7. Migration initiale
+
+La migration supabase/migrations/001_initial_schema.sql propose un premier schéma PostgreSQL. Elle n'est pas à exécuter sur une base de production avant revue technique, définition des politiques d'accès, configuration des secrets et validation institutionnelle.
