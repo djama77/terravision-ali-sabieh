@@ -58,3 +58,10 @@ La durée cible du cahier des charges est de 12 semaines : 2 semaines de diagnos
 
 ## Dépendances critiques
 Disponibilité des données et documents ; désignation des correspondants ; autorisations d'accès ; validation des référentiels ; configuration Supabase et RLS ; hébergement, sauvegarde, maintenance et formation.
+
+
+## Module livré – Gestion des risques et contraintes
+- Interface prototype disponible à `/risques` : registre par projet, catégorie, description factuelle, probabilité, impact, score indicatif, niveau de criticité, prévention, mesure de repli, responsable, échéance, source et justificatif.
+- Recherche, filtres, création, modification et suppression en mémoire navigateur.
+- Seuils et échelles à confirmer avec les acteurs pendant le diagnostic ; aucun risque fictif ne doit être interprété comme un fait régional.
+- Persistance, authentification, droits, historique d'évolution et alertes automatiques restent à développer.
