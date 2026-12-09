@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
-import { Activity, ArrowDownToLine, BarChart3, Bell, BriefcaseBusiness, CalendarDays, CheckCircle2, ChevronDown, CircleAlert, ClipboardList, FileText, FolderKanban, LayoutDashboard, MapPinned, Plus, Search, Settings2, ShieldCheck, Wallet } from "lucide-react";
+import { Activity, ArrowDownToLine, BarChart3, Bell, BriefcaseBusiness, CalendarDays, CheckCircle2, ChevronDown, CircleAlert, ClipboardList, FileText, FolderKanban, LayoutDashboard, MapPinned, Plus, Search, Settings2, ShieldCheck, Wallet, Users } from "lucide-react";
 
 type Project = { id: string; name: string; sector: string; locality: string; status: string; progress: number; budget: number | null; spent: number | null; lead: string };
 const demoProjects: Project[] = [
@@ -16,6 +16,7 @@ const nav = [
   { label: "Vue d'ensemble", icon: LayoutDashboard },
   { label: "Projets", icon: FolderKanban },
   { label: "Planification", icon: CalendarDays },
+  { label: "Coordination institutionnelle", icon: Users },
   { label: "Suivi physique & financier", icon: Wallet },
   { label: "Suivi-évaluation", icon: Activity },
   { label: "Cartographie", icon: MapPinned },
@@ -32,7 +33,7 @@ export default function Home() {
     <aside className="sidebar">
       <div className="brand"><div className="brand-mark">T</div><div><strong>TERRAVISION</strong><span>ALI-SABIEH · DJIBOUTI</span></div></div>
       <div className="side-label">ESPACE RÉGIONAL</div>
-      <nav>{nav.map(item => item.label === "Projets" ? <Link key={item.label} href="/projects" className="nav-item"><item.icon size={18}/>{item.label}</Link> : item.label === "Planification" ? <Link key={item.label} href="/planning" className="nav-item"><item.icon size={18}/>{item.label}</Link> : <button key={item.label} onClick={() => setActive(item.label)} className={active === item.label ? "nav-item active" : "nav-item"}><item.icon size={18}/>{item.label}</button>)}</nav>
+      <nav>{nav.map(item => item.label === "Projets" ? <Link key={item.label} href="/projects" className="nav-item"><item.icon size={18}/>{item.label}</Link> : item.label === "Planification" ? <Link key={item.label} href="/planning" className="nav-item"><item.icon size={18}/>{item.label}</Link> : item.label === "Coordination institutionnelle" ? <Link key={item.label} href="/coordination" className="nav-item"><item.icon size={18}/>{item.label}</Link> : <button key={item.label} onClick={() => setActive(item.label)} className={active === item.label ? "nav-item active" : "nav-item"}><item.icon size={18}/>{item.label}</button>)}</nav>
       <div className="sidebar-bottom"><div className="user-avatar">AR</div><div className="user-meta"><b>Administrateur régional</b><span>Accès démonstration</span></div><Settings2 size={17}/></div>
     </aside>
     <section className="main">
