@@ -54,6 +54,8 @@ Structurer les informations du portefeuille régional, faciliter la planificatio
 | [Alignement avec le mémoire](docs/ALIGNEMENT-MEMOIRE.md) | Problématique, objectifs, méthode et correspondance mémoire/plateforme |
 | [Gouvernance des données](docs/GOUVERNANCE-DES-DONNEES.md) | Acteurs, validation, qualité et sécurité |
 | [Modèle de données](docs/MODELE-DE-DONNEES.md) | Entités, relations et règles de structuration |
+| [Plan de management du projet](docs/PLAN-DE-MANAGEMENT-DU-PROJET.md) | WBS, calendrier, responsabilités, risques et critères de réussite |
+| [Dictionnaire des indicateurs](docs/DICTIONNAIRE-DES-INDICATEURS.md) | Définitions et règles de calcul des indicateurs |
 | [Plan de tests](docs/PLAN-DE-TESTS.md) | Scénarios fonctionnels, qualité et sécurité |
 | [Feuille de route](docs/ROADMAP.md) | Phases de réalisation et priorités |
 | [Migration PostgreSQL initiale](supabase/migrations/001_initial_schema.sql) | Schéma de départ à examiner avant toute exécution |
