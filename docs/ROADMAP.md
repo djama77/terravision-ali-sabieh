@@ -48,6 +48,7 @@ La durée cible du cahier des charges est de 12 semaines : 2 semaines de diagnos
 - Dépôt GitHub et documentation de cadrage disponibles.
 - Registre des projets : prototype frontend avec état temporaire navigateur.
 - Planification : prototype frontend avec état temporaire navigateur.
+- Coordination institutionnelle : prototype frontend avec répertoire indicatif, réunions, comptes rendus et actions liées ; état temporaire navigateur.
 - Schéma SQL initial : présent mais non exécuté sur une base Supabase.
 - Authentification et politiques RLS : non configurées pour la production.
 - Suivi financier/physique, coordination, risques, indicateurs, cartographie et rapports : à développer ou compléter.
