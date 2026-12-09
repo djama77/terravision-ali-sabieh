@@ -18,6 +18,7 @@ const nav = [
   { label: "Planification", icon: CalendarDays },
   { label: "Coordination institutionnelle", icon: Users },
   { label: "Suivi financier", icon: Wallet },
+  { label: "Suivi physique", icon: Activity },
   { label: "Suivi-évaluation", icon: Activity },
   { label: "Cartographie", icon: MapPinned },
   { label: "Rapports", icon: FileText },
@@ -33,7 +34,7 @@ export default function Home() {
     <aside className="sidebar">
       <div className="brand"><div className="brand-mark">T</div><div><strong>TERRAVISION</strong><span>ALI-SABIEH · DJIBOUTI</span></div></div>
       <div className="side-label">ESPACE RÉGIONAL</div>
-      <nav>{nav.map(item => item.label === "Projets" ? <Link key={item.label} href="/projects" className="nav-item"><item.icon size={18}/>{item.label}</Link> : item.label === "Planification" ? <Link key={item.label} href="/planning" className="nav-item"><item.icon size={18}/>{item.label}</Link> : item.label === "Coordination institutionnelle" ? <Link key={item.label} href="/coordination" className="nav-item"><item.icon size={18}/>{item.label}</Link> : item.label === "Suivi financier" ? <Link key={item.label} href="/finance" className="nav-item"><item.icon size={18}/>{item.label}</Link> : <button key={item.label} onClick={() => setActive(item.label)} className={active === item.label ? "nav-item active" : "nav-item"}><item.icon size={18}/>{item.label}</button>)}</nav>
+      <nav>{nav.map(item => item.label === "Projets" ? <Link key={item.label} href="/projects" className="nav-item"><item.icon size={18}/>{item.label}</Link> : item.label === "Planification" ? <Link key={item.label} href="/planning" className="nav-item"><item.icon size={18}/>{item.label}</Link> : item.label === "Coordination institutionnelle" ? <Link key={item.label} href="/coordination" className="nav-item"><item.icon size={18}/>{item.label}</Link> : item.label === "Suivi financier" ? <Link key={item.label} href="/finance" className="nav-item"><item.icon size={18}/>{item.label}</Link> : item.label === "Suivi physique" ? <Link key={item.label} href="/suivi-physique" className="nav-item"><item.icon size={18}/>{item.label}</Link> : <button key={item.label} onClick={() => setActive(item.label)} className={active === item.label ? "nav-item active" : "nav-item"}><item.icon size={18}/>{item.label}</button>)}</nav>
       <div className="sidebar-bottom"><div className="user-avatar">AR</div><div className="user-meta"><b>Administrateur régional</b><span>Accès démonstration</span></div><Settings2 size={17}/></div>
     </aside>
     <section className="main">
