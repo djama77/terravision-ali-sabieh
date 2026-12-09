@@ -72,7 +72,7 @@ Structurer les informations du portefeuille régional, faciliter la planificatio
 
 ## Modules disponibles
 
-Le registre régional est accessible à `/projects`, la planification à `/planning`, la coordination institutionnelle à `/coordination` et le suivi financier à `/finance`. Ces interfaces proposent des démonstrations de saisie et de suivi, mais leurs opérations restent temporaires dans le navigateur et ne sont pas connectées à une base de données.
+Le registre régional est accessible à `/projects`, la planification à `/planning`, la coordination institutionnelle à `/coordination` le suivi financier à `/finance` et le suivi physique à `/suivi-physique`. Ces interfaces proposent des démonstrations de saisie et de suivi, mais leurs opérations restent temporaires dans le navigateur et ne sont pas connectées à une base de données.
 
 ## État actuel
 
@@ -111,6 +111,7 @@ Toute évolution doit préserver le périmètre Ali-Sabieh, la traçabilité, la
 - [Planification opérationnelle](/planning) — activités, responsables, échéances, livrables et suivi indicatif.
 - [Coordination institutionnelle](/coordination) — répertoire indicatif, réunions, comptes rendus, décisions, responsables et échéances.
 - [Suivi budgétaire et financier](/finance) — budget initial/révisé, financement sécurisé, engagements, décaissements, dépenses, périodes, sources et justificatifs.
+- [Suivi physique des réalisations](/suivi-physique) — quantités prévues/réalisées, unités, périodes, livrables, sources et pièces justificatives.
 
 Ces modules fonctionnent actuellement avec un état temporaire dans le navigateur. Ils ne sont pas connectés à Supabase et ne doivent pas recevoir de données administratives réelles.
 
