@@ -36,7 +36,9 @@ Acceptation : calcul des ratios uniquement lorsque numérateur et dénominateur 
 
 ### M05 – Suivi physique
 Objets : activité/réalisation, quantité prévue, quantité réalisée, unité, période, date, preuve, observation, responsable et statut de validation.
-Acceptation : historique périodique des réalisations ; pièces et photos associées lorsque autorisées ; taux calculé uniquement si unité et dénominateur sont cohérents.
+Acceptation : historique périodique des réalisations ; pièces et photos associées lorsque autorisées ; taux calculé uniquement si quantités prévues et réalisées sont connues, unité et période comparables et quantité prévue strictement positive. Les dépassements supérieurs à 100 % sont signalés pour vérification, jamais plafonnés silencieusement.
+
+**Prototype réalisé :** interface `/suivi-physique` avec saisie, modification, suppression et filtres des mises à jour ; quantités prévues/réalisées, unité, période, source, justificatif, responsable et observation. Les données sont fictives et temporaires dans le navigateur ; aucun workflow de validation institutionnelle ni stockage durable n'est disponible.
 
 ### M06 – Risques et contraintes
 Objets : risque, cause, probabilité, impact, niveau, mesure préventive, action corrective, responsable, échéance et état.
