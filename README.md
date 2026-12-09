@@ -57,6 +57,7 @@ Structurer les informations du portefeuille régional, faciliter la planificatio
 | [Plan de management du projet](docs/PLAN-DE-MANAGEMENT-DU-PROJET.md) | WBS, calendrier, responsabilités, risques et critères de réussite |
 | [Dictionnaire des indicateurs](docs/DICTIONNAIRE-DES-INDICATEURS.md) | Définitions et règles de calcul des indicateurs |
 | [Plan de tests](docs/PLAN-DE-TESTS.md) | Scénarios fonctionnels, qualité et sécurité |
+| [Étude comparative GitHub](docs/ETUDE-COMPARATIVE-PROJETS-GITHUB.md) | Inspirations OpenProject, Hikaya Activity, Indicator Library et Plane |
 | [Feuille de route](docs/ROADMAP.md) | Phases de réalisation et priorités |
 | [Migration PostgreSQL initiale](supabase/migrations/001_initial_schema.sql) | Schéma de départ à examiner avant toute exécution |
 
@@ -68,6 +69,10 @@ Structurer les informations du portefeuille régional, faciliter la planificatio
 - Visualisation : Recharts.
 - Versionnement : GitHub.
 - Hébergement cible : Vercel, après tests et configuration.
+
+## Module disponible
+
+Le registre régional est accessible à l'adresse `/projects`. Il propose une démonstration de création, consultation, modification, suppression, filtrage et export CSV des fiches projets. Les opérations restent temporaires dans le navigateur et ne sont pas connectées à une base de données.
 
 ## État actuel
 
