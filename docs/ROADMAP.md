@@ -53,7 +53,9 @@ La durée cible du cahier des charges est de 12 semaines : 2 semaines de diagnos
 - Suivi physique : prototype frontend avec quantités prévues/réalisées, unités, périodes, livrables, sources et justificatifs ; taux calculé uniquement si les données sont comparables ; état temporaire navigateur.
 - Schéma SQL initial : présent mais non exécuté sur une base Supabase.
 - Authentification et politiques RLS : non configurées pour la production.
-- Risques, indicateurs, cartographie et rapports : à développer ou compléter.
+- Risques : prototype frontend disponible à `/risques`, état temporaire navigateur.
+- Indicateurs et suivi-évaluation : prototype frontend disponible à `/indicateurs`, définitions et observations historisées localement ; état temporaire navigateur.
+- Cartographie et rapports : à développer ou compléter.
 - Assistant intelligent : hors périmètre de la première version opérationnelle.
 
 ## Dépendances critiques
@@ -65,3 +67,10 @@ Disponibilité des données et documents ; désignation des correspondants ; aut
 - Recherche, filtres, création, modification et suppression en mémoire navigateur.
 - Seuils et échelles à confirmer avec les acteurs pendant le diagnostic ; aucun risque fictif ne doit être interprété comme un fait régional.
 - Persistance, authentification, droits, historique d'évolution et alertes automatiques restent à développer.
+
+
+## Module livré – Indicateurs et suivi-évaluation
+- Interface prototype disponible à `/indicateurs` : dictionnaire d'indicateurs, rattachement aux quatre axes du PND ADEEG 2025–2030, objectif stratégique, niveau de résultat, unité, référence, cible, sens d'évolution, formule, désagrégation, fréquence, responsable et source.
+- Ajout d'observations datées par période, avec source, justificatif, commentaire et état de traitement ; historique conservé localement.
+- La progression vers une cible n'est calculée que si la référence, la cible, la dernière observation et le sens d'évolution sont connus et compatibles. Les valeurs manquantes ne sont jamais remplacées par zéro.
+- Les exemples sont fictifs ; les valeurs de référence et cibles réelles doivent être définies après diagnostic et validation documentaire. Persistance, authentification, audit et workflow institutionnel restent à développer.
