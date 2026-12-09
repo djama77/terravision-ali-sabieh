@@ -124,3 +124,8 @@ Ces modules fonctionnent actuellement avec un état temporaire dans le navigateu
 - [Gouvernance des données](docs/GOUVERNANCE-DES-DONNEES.md)
 - [Modèle de données](docs/MODELE-DE-DONNEES.md)
 - [Plan de tests](docs/PLAN-DE-TESTS.md)
+
+
+## Module 6 – Risques et contraintes
+
+Route : `/risques`. Le prototype permet de tenir un registre des risques et contraintes par projet, de renseigner probabilité et impact (échelle indicative de 1 à 5), de documenter les mesures de prévention et de repli, le responsable, l'échéance, la source et le justificatif. Recherche, filtres et opérations locales de création, modification et suppression sont disponibles. Les exemples sont fictifs et conservés temporairement dans le navigateur ; les seuils de criticité doivent être confirmés lors du diagnostic. Ce module ne constitue pas un dispositif institutionnel de validation.
