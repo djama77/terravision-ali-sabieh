@@ -129,3 +129,8 @@ Ces modules fonctionnent actuellement avec un état temporaire dans le navigateu
 ## Module 6 – Risques et contraintes
 
 Route : `/risques`. Le prototype permet de tenir un registre des risques et contraintes par projet, de renseigner probabilité et impact (échelle indicative de 1 à 5), de documenter les mesures de prévention et de repli, le responsable, l'échéance, la source et le justificatif. Recherche, filtres et opérations locales de création, modification et suppression sont disponibles. Les exemples sont fictifs et conservés temporairement dans le navigateur ; les seuils de criticité doivent être confirmés lors du diagnostic. Ce module ne constitue pas un dispositif institutionnel de validation.
+
+
+## Module 7 – Indicateurs et suivi-évaluation
+
+Route : `/indicateurs`. Le prototype permet de définir des indicateurs rattachés aux quatre axes du PND ADEEG 2025–2030, de préciser leur définition opérationnelle, niveau de résultat, unité, méthode, sens d'évolution, valeur de référence, cible, désagrégations, fréquence, responsable et source. Les observations sont ajoutées par période et conservées dans un historique avec date, source, justificatif, commentaire et état de traitement. Les valeurs de référence et cibles peuvent rester non renseignées ; la progression vers une cible n'est calculée que si les valeurs nécessaires et le sens d'évolution sont disponibles. Les exemples sont fictifs et l'état reste temporaire dans le navigateur, sans validation institutionnelle ni connexion à Supabase.
