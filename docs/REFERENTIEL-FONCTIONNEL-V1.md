@@ -32,6 +32,8 @@ Acceptation : compte rendu de réunion et suivi des décisions jusqu'à clôture
 Objets distincts : budget initial/révisé, financement sécurisé, engagement, décaissement et dépense ; période, source, pièce justificative et validation.
 Acceptation : calcul des ratios uniquement lorsque numérateur et dénominateur sont connus et comparables ; aucune confusion entre financement annoncé et sécurisé.
 
+**Prototype réalisé :** interface `/finance` avec saisie et consultation de six catégories, période, devise, source, référence de justificatif, commentaire et état indicatif. Les agrégats financiers ne sont pas calculés afin d'éviter les doubles comptes entre périodes ou catégories. Données temporaires en mémoire navigateur, sans validation réelle.
+
 ### M05 – Suivi physique
 Objets : activité/réalisation, quantité prévue, quantité réalisée, unité, période, date, preuve, observation, responsable et statut de validation.
 Acceptation : historique périodique des réalisations ; pièces et photos associées lorsque autorisées ; taux calculé uniquement si unité et dénominateur sont cohérents.
