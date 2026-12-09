@@ -32,7 +32,7 @@ export default function Home() {
     <aside className="sidebar">
       <div className="brand"><div className="brand-mark">T</div><div><strong>TERRAVISION</strong><span>ALI-SABIEH · DJIBOUTI</span></div></div>
       <div className="side-label">ESPACE RÉGIONAL</div>
-      <nav>{nav.map(item => {item.label === "Projets" ? <Link key={item.label} href="/projects" className="nav-item"><item.icon size={18}/>{item.label}</Link> : <button key={item.label} onClick={() => setActive(item.label)} className={active === item.label ? "nav-item active" : "nav-item"}><item.icon size={18}/>{item.label}</button>})}</nav>
+      <nav>{nav.map(item => item.label === "Projets" ? <Link key={item.label} href="/projects" className="nav-item"><item.icon size={18}/>{item.label}</Link> : <button key={item.label} onClick={() => setActive(item.label)} className={active === item.label ? "nav-item active" : "nav-item"}><item.icon size={18}/>{item.label}</button>)}</nav>
       <div className="sidebar-bottom"><div className="user-avatar">AR</div><div className="user-meta"><b>Administrateur régional</b><span>Accès démonstration</span></div><Settings2 size={17}/></div>
     </aside>
     <section className="main">
