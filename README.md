@@ -1,57 +1,98 @@
 # TERRAVISION – Ali-Sabieh
 
-Plateforme régionale de gouvernance, de planification et de suivi-évaluation des projets et programmes de développement public.
+**La donnée au service du pilotage du développement régional.**
 
-## Objectif
-Centraliser les informations sur les projets publics de la région d'Ali-Sabieh, faciliter leur planification, suivre leur avancement physique et financier, mesurer les résultats et produire des rapports d'aide à la décision.
+Plateforme numérique prototype de gouvernance, de planification, de coordination et de suivi-évaluation des projets et programmes de développement public dans la région d'Ali-Sabieh, République de Djibouti.
 
-## Périmètre
-Ali-Sabieh-ville, Holl-Holl, Ali-Addé, Assamo et les autres localités de la région.
+## Référence académique
 
-## Modules prévus
-1. Registre régional des projets
-2. Planification des projets
-3. Coordination institutionnelle
-4. Suivi budgétaire et financier
-5. Suivi physique des réalisations
-6. Gestion des risques et contraintes
-7. Suivi-évaluation et indicateurs
-8. Cartographie interactive
-9. Tableaux de bord et rapports
-10. Assistant intelligent (phase ultérieure)
+Le projet illustre le mémoire de Licence professionnelle en Gestion de Projet :
 
-## Livrables
-- Module de planification
-- Suivi physique et financier
-- Suivi-évaluation
-- Tableau de bord régional
-- Cartographie interactive
-- Gestion des utilisateurs et des rôles
-- Production des rapports
-- Documentation technique et guide utilisateur
-- Prototype fonctionnel
-- Rapport de tests et de validation
+> « Conception d’un dispositif intégré de gouvernance, de planification et de suivi-évaluation des projets et programmes de développement public : cas de la région d’Ali-Sabieh ».
 
-## Calendrier prévisionnel
-| Phase | Activité | Durée |
+TERRAVISION est un prototype d'appui à la conception. Il ne constitue pas un système officiellement adopté, ne crée pas une nouvelle structure administrative et ne remplace pas les systèmes ni les responsabilités des institutions.
+
+## Finalité
+
+Structurer les informations du portefeuille régional, faciliter la planification et la coordination, documenter l'avancement physique et financier, suivre les résultats et produire des éléments d'aide à la décision.
+
+## Périmètre territorial et stratégique
+
+- Région d'Ali-Sabieh : Ali-Sabieh-ville, Holl-Holl, Ali-Addé, Assamo et localités rurales pertinentes.
+- Alignement prévu sur le PND ADEEG 2025–2030, sous réserve d'intégration des référentiels officiels validés.
+- Secteurs indicatifs : éducation, santé, eau, agriculture, élevage, énergie, infrastructures, emploi, environnement et développement économique et social.
+
+## Modules fonctionnels cibles
+
+1. Registre régional des projets et programmes.
+2. Planification opérationnelle : objectifs, résultats, activités, tâches, jalons et responsabilités.
+3. Coordination institutionnelle : acteurs, réunions, décisions et actions.
+4. Suivi financier : budget initial/révisé, financement, engagements, décaissements et dépenses.
+5. Suivi physique : réalisations, preuves, périodes et progression.
+6. Gestion des risques, contraintes et mesures correctives.
+7. Suivi-évaluation : indicateurs, références, cibles, observations et sources.
+8. Cartographie interactive des interventions.
+9. Tableaux de bord et rapports périodiques.
+10. Assistant intelligent, uniquement dans une phase ultérieure et avec validation humaine.
+
+## Principes non négociables
+
+- Une donnée absente n'est jamais assimilée à zéro.
+- Toute valeur de suivi doit être datée, sourcée et rattachée à une période.
+- Les états brouillon, soumis, validé, retourné et archivé sont distincts.
+- Les données provisoires ne sont pas présentées comme validées.
+- Les rôles de saisie, validation et consultation sont séparés.
+- Les données de démonstration sont fictives et explicitement signalées.
+- Les institutions restent responsables des données qu'elles produisent.
+- Aucun chiffre, projet, résultat ou indicateur réel ne doit être inventé.
+
+## Documentation du projet
+
+| Document | Contenu |
+|---|---|
+| [Cahier des charges](docs/CAHIER-DES-CHARGES.md) | Besoins fonctionnels et exigences |
+| [Alignement avec le mémoire](docs/ALIGNEMENT-MEMOIRE.md) | Problématique, objectifs, méthode et correspondance mémoire/plateforme |
+| [Gouvernance des données](docs/GOUVERNANCE-DES-DONNEES.md) | Acteurs, validation, qualité et sécurité |
+| [Modèle de données](docs/MODELE-DE-DONNEES.md) | Entités, relations et règles de structuration |
+| [Plan de tests](docs/PLAN-DE-TESTS.md) | Scénarios fonctionnels, qualité et sécurité |
+| [Feuille de route](docs/ROADMAP.md) | Phases de réalisation et priorités |
+| [Migration PostgreSQL initiale](supabase/migrations/001_initial_schema.sql) | Schéma de départ à examiner avant toute exécution |
+
+## Architecture technique cible
+
+- Interface : Next.js, React, TypeScript.
+- Données et authentification : PostgreSQL / Supabase, après configuration sécurisée.
+- Cartographie : Leaflet / OpenStreetMap.
+- Visualisation : Recharts.
+- Versionnement : GitHub.
+- Hébergement cible : Vercel, après tests et configuration.
+
+## État actuel
+
+Le dépôt contient une première interface de démonstration et les documents de conception. Les données affichées dans l'interface sont fictives. La migration SQL est une base de conception : elle n'a pas été appliquée à une base Supabase. L'authentification réelle, les politiques RLS détaillées, les opérations CRUD connectées, les exports et la cartographie interactive restent à développer et tester.
+
+## Feuille de route indicative
+
+| Phase | Activité | Durée indicative |
 |---|---|---:|
-| 1 | Cadrage et validation des besoins | 2 semaines |
-| 2 | Conception fonctionnelle et technique | 2 semaines |
-| 3 | Développement de la base et des modules | 4 semaines |
-| 4 | Tests et intégration des données pilotes | 2 semaines |
+| 1 | Diagnostic, cadrage et validation des besoins | 2 semaines |
+| 2 | Conception fonctionnelle, gouvernance et modèle de données | 2 semaines |
+| 3 | Développement du registre, de la planification et du suivi | 4 semaines |
+| 4 | Tests, qualité des données et intégration pilote autorisée | 2 semaines |
 | 5 | Formation et ajustements | 1 semaine |
-| 6 | Lancement pilote | 1 semaine |
-| **Total** | | **12 semaines** |
+| 6 | Lancement pilote après validation institutionnelle | 1 semaine |
 
-## Principes
-- La plateforme est un outil d'appui et ne remplace aucune compétence institutionnelle.
-- Les données non renseignées ne sont jamais assimilées à zéro.
-- Les données doivent distinguer les états provisoire, soumis et validé.
-- Les accès seront organisés selon les rôles.
-- Aucun projet ou chiffre réel ne sera inventé : les données de démonstration seront explicitement fictives.
+## Démarrage local
 
-## Démarrage
-Le prototype initial est une interface de démonstration. La connexion à une base PostgreSQL/Supabase, l'authentification réelle et les workflows de validation seront ajoutés après configuration des environnements.
+Prérequis : Node.js LTS et npm.
 
-## Stack cible
-Next.js, TypeScript, PostgreSQL/Supabase, Leaflet/OpenStreetMap, Recharts et Vercel.
+```bash
+npm install
+npm run dev
+```
+
+Ouvrir ensuite http://localhost:3000.
+
+## Contributions et décisions
+
+Toute évolution doit préserver le périmètre Ali-Sabieh, la traçabilité, la qualité des données, la séparation des rôles et la distinction entre prototype et système opérationnel.
