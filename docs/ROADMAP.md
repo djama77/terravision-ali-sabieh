@@ -51,7 +51,7 @@ La durée cible du cahier des charges est de 12 semaines : 2 semaines de diagnos
 - Coordination institutionnelle : prototype frontend avec répertoire indicatif, réunions, comptes rendus et actions liées ; état temporaire navigateur.
 - Schéma SQL initial : présent mais non exécuté sur une base Supabase.
 - Authentification et politiques RLS : non configurées pour la production.
-- Suivi financier/physique, coordination, risques, indicateurs, cartographie et rapports : à développer ou compléter.
+- Suivi financier/physique, risques, indicateurs, cartographie et rapports : à développer ou compléter.
 - Assistant intelligent : hors périmètre de la première version opérationnelle.
 
 ## Dépendances critiques
