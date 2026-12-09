@@ -70,9 +70,9 @@ Structurer les informations du portefeuille régional, faciliter la planificatio
 - Versionnement : GitHub.
 - Hébergement cible : Vercel, après tests et configuration.
 
-## Module disponible
+## Modules disponibles
 
-Le registre régional est accessible à l'adresse `/projects`. Il propose une démonstration de création, consultation, modification, suppression, filtrage et export CSV des fiches projets. Les opérations restent temporaires dans le navigateur et ne sont pas connectées à une base de données.
+Le registre régional est accessible à `/projects`, la planification à `/planning` et la coordination institutionnelle à `/coordination`. Ces interfaces proposent des démonstrations de saisie et de suivi, mais leurs opérations restent temporaires dans le navigateur et ne sont pas connectées à une base de données.
 
 ## État actuel
 
@@ -109,6 +109,7 @@ Toute évolution doit préserver le périmètre Ali-Sabieh, la traçabilité, la
 
 - [Registre régional des projets](/projects) — création, consultation, modification, filtres et export CSV.
 - [Planification opérationnelle](/planning) — activités, responsables, échéances, livrables et suivi indicatif.
+- [Coordination institutionnelle](/coordination) — répertoire indicatif, réunions, comptes rendus, décisions, responsables et échéances.
 
 Ces deux modules fonctionnent actuellement avec un état temporaire dans le navigateur. Ils ne sont pas connectés à Supabase et ne doivent pas recevoir de données administratives réelles.
 
