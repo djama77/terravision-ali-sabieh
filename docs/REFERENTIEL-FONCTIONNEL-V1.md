@@ -103,3 +103,10 @@ L'activation de l'authentification, des politiques Row Level Security (RLS), des
 6. Cartographie.
 7. Rapports et tableaux de bord.
 8. Assistant intelligent, uniquement après stabilisation et gouvernance des données.
+
+
+## Module 6 – Gestion des risques et contraintes
+
+**Fonctions du prototype :** registre des risques/contraintes rattachés à un projet ; catégories (technique, financière, calendrier, institutionnelle, logistique, ressources humaines, environnement/climat, sociale, sécuritaire, autre) ; description factuelle ; probabilité et impact sur une échelle indicative de 1 à 5 ; score P × I ; niveau indicatif ; mesures de prévention/réduction et de repli/correction ; responsable, échéance, état de traitement, source et justificatif ; recherche, filtres et gestion locale des fiches.
+
+**Règles de gestion :** un score est affiché uniquement si probabilité et impact sont tous deux renseignés. Les seuils de criticité sont provisoires et doivent être validés après diagnostic. Un risque (événement incertain) est distingué d'une contrainte (difficulté déjà présente). Le statut de traitement ne vaut pas validation institutionnelle. Les données de démonstration sont fictives et temporaires dans le navigateur ; persistance, journal d'audit, notifications et workflow institutionnel ne sont pas encore implémentés.
