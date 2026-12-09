@@ -14,7 +14,7 @@ Ce document décrit les principales entités nécessaires au pilotage du portefe
 | Localisations | Sites ou localités d'intervention | Rattachées aux projets |
 | Activités | Décomposition opérationnelle | Rattachées à un projet |
 | Jalons | Échéances et livrables clés | Rattachés à un projet ou une activité |
-| Suivis physiques | Réalisations observées à une date | Projet ou activité |
+| Suivis physiques | Réalisations observées à une date : livrable, quantité prévue/réalisée, unité, période, source et justificatif | Projet ou activité |
 | Suivis financiers | Budget initial/révisé, financement sécurisé, engagement, décaissement, dépense | Projet et période, source, devise et validation |
 | Indicateurs | Définitions et méthodes de mesure | Projet ou programme |
 | Observations d'indicateurs | Valeurs mesurées à une période | Indicateur et source |
@@ -59,6 +59,8 @@ Ce document décrit les principales entités nécessaires au pilotage du portefe
 6. Distinguer budget initial, budget révisé, financement sécurisé, engagement, décaissement et dépense. Ne pas additionner ces catégories entre elles ; vérifier la compatibilité des périodes et devises avant tout ratio ou agrégat.
 7. Stocker les coordonnées en latitude/longitude seulement si leur source et leur précision sont connues.
 8. Ne pas confondre réalisation physique, dépense et résultat de développement.
+9. Calculer un taux physique uniquement si quantité prévue > 0, quantité réalisée connue, unité et période comparables ; conserver les valeurs brutes et signaler tout taux supérieur à 100 % pour vérification.
+10. Une quantité non renseignée reste NULL et ne vaut jamais zéro.
 
 ## 6. Indicateurs : dictionnaire minimal
 
