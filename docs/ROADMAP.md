@@ -1,88 +1,57 @@
 # Feuille de route – TERRAVISION Ali-Sabieh
 
-Cette feuille de route relie la démarche du mémoire de Gestion de Projet à la construction progressive du prototype numérique. Les durées sont indicatives et devront être ajustées selon les ressources, les validations et la disponibilité des données.
+La durée cible du cahier des charges est de 12 semaines : 2 semaines de diagnostic, 2 semaines de conception, 4 semaines de développement, 2 semaines de tests, 1 semaine de formation et 1 semaine de décision de lancement pilote. Cette durée reste indicative et dépend des validations institutionnelles, des ressources et de la disponibilité des données.
 
-## Phase 1 – Diagnostic et cadrage (2 semaines)
+## Phase 1 – Diagnostic et cadrage (semaines 1–2)
+- Identifier institutions, acteurs, sources de données et circuits existants.
+- Examiner documents de planification, projets, budgets et rapports disponibles.
+- Conduire entretiens et, si nécessaire, questionnaire.
+- Cartographier acteurs, besoins, contraintes et pratiques.
+**Livrables :** diagnostic, cartographie des acteurs, note de cadrage.
 
-- Identifier les institutions, acteurs et sources de données pertinentes.
-- Examiner les documents de planification, projets et rapports disponibles.
-- Décrire les circuits de collecte, transmission, validation et restitution.
-- Recueillir les besoins par entretiens et, si nécessaire, questionnaire.
-- Définir le périmètre pilote et les contraintes.
-- Produire une cartographie des acteurs et des processus.
+## Phase 2 – Conception fonctionnelle et technique (semaines 3–4)
+- Valider les processus cibles sans présumer de l'absence ou de la défaillance des dispositifs existants.
+- Valider référentiels, dictionnaire de données, rôles, workflow et indicateurs.
+- Concevoir architecture, maquettes, modèle de données et sécurité.
+**Livrables :** cahier des charges validé, modèle de données, maquettes, matrice des droits.
 
-**Livrables :** note de cadrage, diagnostic, cartographie des acteurs et besoins priorisés.
+## Phase 3 – Développement du prototype (semaines 5–8)
+1. Registre régional des projets et référentiels.
+2. Planification, activités, jalons et responsabilités.
+3. Coordination, réunions, décisions et risques.
+4. Suivi physique et financier.
+5. Indicateurs et observations.
+6. Cartographie, tableaux de bord et rapports.
+7. Assistant intelligent uniquement comme évolution conditionnée à la qualité et à la gouvernance des données.
+**Livrables :** prototype de test, documentation technique et jeu de démonstration clairement fictif.
 
-## Phase 2 – Conception fonctionnelle et technique (2 semaines)
-
-- Valider les processus cibles sans présumer que les dispositifs existants sont absents ou défaillants.
-- Définir les rôles et responsabilités.
-- Valider le dictionnaire des données et les règles de qualité.
-- Concevoir les maquettes, le modèle de données et les workflows.
-- Définir les indicateurs, sources et fréquences de mise à jour.
-- Préparer les règles de sécurité, de sauvegarde et de validation.
-
-**Livrables :** cahier des charges validé, modèle de données, maquettes, matrice des rôles et règles de gouvernance.
-
-## Phase 3 – Développement du prototype (4 semaines)
-
-Ordre de priorité :
-1. Référentiels des institutions, secteurs et localités.
-2. Registre régional des projets.
-3. Planification des activités et jalons.
-4. Suivi physique et financier historisé.
-5. Indicateurs et observations de suivi-évaluation.
-6. Gestion des risques et actions de coordination.
-7. Tableau de bord régional.
-8. Cartographie et rapports.
-
-**Livrables :** version fonctionnelle de test et documentation technique.
-
-## Phase 4 – Tests et intégration pilote (2 semaines)
-
-- Exécuter le plan de tests fonctionnels.
-- Contrôler les règles de qualité et la gestion des données manquantes.
-- Tester les rôles, les permissions et la séparation saisie/validation.
+## Phase 4 – Tests et intégration pilote (semaines 9–10)
+- Tester fonctions, calculs, données manquantes, exports et sécurité.
+- Vérifier les permissions de chaque profil et les politiques RLS.
 - Importer uniquement des données pilotes autorisées.
-- Corriger les anomalies et consigner les preuves.
+- Corriger et documenter les anomalies.
+**Livrables :** rapport de tests, registre des anomalies, jeu pilote documenté.
 
-**Livrables :** rapport de tests, registre des anomalies et jeu de données pilote documenté.
+## Phase 5 – Formation et ajustements (semaine 11)
+- Former les utilisateurs pilotes et correspondants.
+- Tester les procédures de mise à jour, validation et restitution.
+- Recueillir les retours et actualiser les guides.
+**Livrables :** guide utilisateur, supports et compte rendu.
 
-## Phase 5 – Formation et ajustements (1 semaine)
+## Phase 6 – Décision de lancement pilote (semaine 12)
+- Vérifier sécurité, sauvegardes, responsabilités et disponibilité du support.
+- Faire valider le périmètre et les rôles par les autorités compétentes.
+- Réaliser la recette et documenter les réserves.
+**Livrables :** procès-verbal de recette et décision formelle de lancement, report ou corrections.
 
-- Former les utilisateurs pilotes.
-- Tester les procédures de mise à jour et de validation.
-- Recueillir les retours.
-- Ajuster les guides et l'interface.
-
-**Livrables :** guide utilisateur, supports de formation et compte rendu des ajustements.
-
-## Phase 6 – Décision de lancement pilote (1 semaine)
-
-- Vérifier les conditions de sécurité et de fonctionnement.
-- Faire valider le périmètre et les responsabilités par les autorités compétentes.
-- Établir un procès-verbal de recette.
-- Décider du lancement, du report ou des corrections complémentaires.
-
-**Livrables :** dossier de recette et décision formelle sur le pilote.
+## État technique constaté
+- Dépôt GitHub et documentation de cadrage disponibles.
+- Registre des projets : prototype frontend avec état temporaire navigateur.
+- Planification : prototype frontend avec état temporaire navigateur.
+- Schéma SQL initial : présent mais non exécuté sur une base Supabase.
+- Authentification et politiques RLS : non configurées pour la production.
+- Suivi financier/physique, coordination, risques, indicateurs, cartographie et rapports : à développer ou compléter.
+- Assistant intelligent : hors périmètre de la première version opérationnelle.
 
 ## Dépendances critiques
-
-- Disponibilité des documents et référentiels officiels.
-- Désignation des interlocuteurs et validateurs par les institutions.
-- Autorisation d'utiliser les données.
-- Configuration de l'hébergement, de l'authentification et des politiques RLS.
-- Ressources pour la maintenance et la continuité de service.
-
-## Critères de passage entre phases
-
-Une phase ne passe à la suivante que lorsque ses livrables sont documentés et revus. Les données de démonstration ne peuvent pas être utilisées pour conclure à une performance réelle du dispositif.
-
-## Priorités techniques du dépôt
-
-1. Remplacer progressivement les données statiques par une couche de données typée.
-2. Construire le registre avec création, consultation, modification et archivage contrôlés.
-3. Ajouter les modules de planification et de suivi.
-4. Configurer Supabase après revue du schéma et des politiques de sécurité.
-5. Ajouter cartographie et exports.
-6. Automatiser les tests et préparer le déploiement.
+Disponibilité des données et documents ; désignation des correspondants ; autorisations d'accès ; validation des référentiels ; configuration Supabase et RLS ; hébergement, sauvegarde, maintenance et formation.
