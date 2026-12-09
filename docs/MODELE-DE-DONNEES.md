@@ -80,3 +80,10 @@ Chaque indicateur doit documenter :
 ## 7. Migration initiale
 
 La migration supabase/migrations/001_initial_schema.sql propose un premier schéma PostgreSQL. Elle n'est pas à exécuter sur une base de production avant revue technique, définition des politiques d'accès, configuration des secrets et validation institutionnelle.
+
+
+## 8. Registre des risques et contraintes
+
+Champs conceptuels recommandés : identifiant, projet associé, nature (risque ou contrainte), catégorie, description factuelle, probabilité (1–5, nullable), impact (1–5, nullable), score indicatif calculé uniquement si les deux valeurs sont connues, mesures de prévention/réduction, mesure de repli/correction, responsable, échéance, état de traitement, source, référence justificative, date de mise à jour et historique des changements.
+
+Le score P × I est un outil de priorisation et non une mesure absolue. Les seuils faible/modéré/élevé/critique doivent être définis avec les acteurs au cours du diagnostic. Une absence d'évaluation reste inconnue et ne vaut pas zéro. Une contrainte existante doit être décrite comme un fait observé, sans la qualifier automatiquement de risque.
