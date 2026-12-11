@@ -103,3 +103,14 @@ Une définition peut comporter plusieurs observations. Une nouvelle observation 
 **Site d'intervention :** identifiant, projet associé, nom du site, localité, secteur, statut, latitude nullable, longitude nullable, source de localisation, précision/méthode, date de mise à jour et auteur dans la cible technique.
 
 Les deux coordonnées doivent être renseignées ensemble. Latitude comprise entre −90 et 90 ; longitude comprise entre −180 et 180. Toute coordonnée doit être accompagnée d'une source et, si possible, d'une précision. Une localité textuelle ne permet pas de déduire automatiquement la position exacte d'un ouvrage ou d'un projet. Les points non géolocalisés restent dans le registre sans être placés sur la carte.
+
+
+## 11. Reporting et consolidation (cible)
+
+Le modèle de reporting devra agréger les données sources sans recopier manuellement les valeurs des modules métiers. Entités cibles :
+- **reporting_period** : type (mois, semestre, année), date de début/fin, libellé et statut de clôture.
+- **report_snapshot** : identifiant, période, filtres appliqués, date de génération, auteur, version, statut (brouillon, soumis, validé, publié, archivé) et référence aux sources.
+- **report_snapshot_line** : indicateur/projet, dimensions (axe, secteur, localité, institution), valeur, unité, période, statut de validation, source et note méthodologique.
+- **data_quality_issue** : objet source, champ concerné, type d'anomalie, gravité, statut, responsable et date de résolution.
+
+Les instantanés de rapport doivent conserver la traçabilité des valeurs utilisées à la date de génération. La consolidation doit distinguer données manquantes, à vérifier, soumises, validées et retournées. Une valeur manquante n'est jamais zéro. Les sommes financières ne doivent agréger que des catégories homogènes, de même devise, période et définition ; budget, financement, engagement, décaissement et dépense restent distincts.
