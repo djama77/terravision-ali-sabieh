@@ -63,7 +63,9 @@ Constat de revue :
 - Les interfaces Next.js du prototype utilisent actuellement un état local temporaire ; elles ne sont pas connectées à une base persistante.
 - Le dépôt ne contient pas encore de couche d'accès PostgreSQL ni de gestion de session/autorisation adaptée à Neon.
 
-Avant toute exécution SQL, préparer une migration dédiée à Neon :
+Une première migration dédiée au test a été préparée dans `neon/migrations/001_initial_schema.sql`. Elle remplace la dépendance `auth.users` par un identifiant local de profil et un champ `auth_subject` réservé à un futur fournisseur d'identité. Elle conserve l'activation RLS sans créer de politiques permissives. **Elle n'a pas été exécutée ni testée sur un serveur Neon.**
+
+Avant toute exécution SQL, relire cette migration dédiée à Neon :
 1. conserver les noms et règles métier des entités ;
 2. définir un modèle d'identité indépendant du schéma Supabase (ou choisir explicitement un fournisseur d'authentification compatible) ;
 3. définir les rôles et les règles d'accès avant toute exposition des données ;
