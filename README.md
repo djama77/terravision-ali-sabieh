@@ -64,6 +64,7 @@ Structurer les informations du portefeuille régional, faciliter la planificatio
 ## Préparation de l'environnement Neon
 
 - [Guide Neon – environnement de test gratuit](docs/NEON-ENVIRONNEMENT-TEST.md) : création manuelle, garde-fous de coûts, configuration des secrets et étapes de validation. Aucun projet Neon n'est créé automatiquement.
+- [Migration PostgreSQL dédiée à Neon](neon/migrations/001_initial_schema.sql) : adaptation de test du schéma, non exécutée et à relire avant usage.
 
 ## Architecture technique cible
 
