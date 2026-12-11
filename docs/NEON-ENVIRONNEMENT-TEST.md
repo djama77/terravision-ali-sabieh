@@ -1,6 +1,6 @@
 # TERRAVISION – Environnement de test Neon (PostgreSQL)
 
-**Statut : préparation documentaire uniquement — aucun projet Neon n'a été créé et aucune base n'a été modifiée.**
+**Statut : projet Neon créé par le propriétaire du compte Diaspora (déclaration utilisateur du 11 décembre 2026) ; accès au tableau de bord non vérifié indépendamment. Aucune base n'a été modifiée et aucune migration n'a été exécutée.**
 
 ## 1. Objectif et périmètre
 
@@ -24,18 +24,17 @@ Références :
 - https://neon.com/docs/introduction/plans
 - https://neon.com/blog/neon-free-plan-1-gb-per-project
 
-## 3. Création manuelle du projet de test
+## 3. État de création du projet de test
 
-Cette étape nécessite une action du propriétaire du compte Neon ; elle n'est pas exécutée par ce dépôt.
+Le propriétaire indique avoir créé le projet depuis son compte Neon Diaspora. Cette déclaration est enregistrée, mais le tableau de bord n'est pas accessible depuis cette vérification ; le nom exact, le plan, la région et les quotas restent donc à confirmer visuellement.
 
-1. Ouvrir https://console.neon.tech/ et se connecter.
-2. Créer un projet nommé `terravision-ali-sabieh-test`.
-3. Sélectionner le plan **Free** et vérifier le coût affiché : **0 USD/mois**.
-4. Choisir une région européenne proche des utilisateurs et de l'hébergement de test ; vérifier les régions actuellement proposées dans le tableau de bord.
-5. Conserver la branche initiale `main` pour ce bac à sable ; ne pas créer de branches payantes.
-6. Créer ou conserver une base PostgreSQL dédiée au test.
-7. Copier la chaîne de connexion PostgreSQL depuis le tableau de bord, de préférence la chaîne pooled pour une application web si Neon la propose pour ce projet.
-8. Ne jamais déposer cette chaîne dans Git, dans un ticket, dans le code client ou dans un fichier partagé.
+Contrôles à effectuer dans https://console.neon.tech/ :
+1. Ouvrir le projet créé depuis le compte Diaspora.
+2. Vérifier le nom du projet et le plan **Free**, avec un coût affiché de **0 USD/mois**.
+3. Vérifier qu'aucun moyen de paiement ni upgrade n'est demandé.
+4. Vérifier la branche et la base PostgreSQL à utiliser pour le test.
+5. Vérifier la région proposée et les quotas affichés.
+6. Copier la chaîne de connexion PostgreSQL uniquement dans le fichier local `.env.local`, jamais dans Git, un ticket, le code client ou un fichier partagé.
 
 **Arrêt obligatoire si le tableau de bord demande un moyen de paiement, un upgrade ou affiche un coût non nul : ne pas confirmer et revenir demander validation.**
 
@@ -99,7 +98,7 @@ Ne pas supprimer ni remplacer la migration Supabase d'origine : elle reste une r
 ## 8. Hors périmètre et autorisations requises
 
 Cette préparation ne :
-- crée pas de compte ou de projet Neon ;
+- ne vérifie pas directement le tableau de bord Neon ni les paramètres du projet créé par le propriétaire ;
 - ne déclenche aucun paiement ;
 - ne modifie aucun projet Supabase ;
 - ne modifie aucune base existante ;
