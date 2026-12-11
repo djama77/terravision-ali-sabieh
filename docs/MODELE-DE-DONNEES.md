@@ -96,3 +96,10 @@ Le score P × I est un outil de priorisation et non une mesure absolue. Les seui
 **Observation d'indicateur :** identifiant, indicateur associé, valeur numérique nullable, période de référence, date d'observation, source, référence justificative, commentaire/limite méthodologique, état de traitement, auteur et horodatage dans la cible technique.
 
 Une définition peut comporter plusieurs observations. Une nouvelle observation ne remplace pas les précédentes. Une valeur inconnue reste NULL. La progression vers une cible n'est calculée que si la référence, la cible et l'observation sont disponibles, les unités et périodes sont comparables, le sens d'évolution est explicite et la cible diffère de la référence. Les valeurs hors plage attendue sont signalées pour examen et ne sont pas corrigées automatiquement. Les exemples de prototype ne sont pas des indicateurs officiels ni des valeurs observées dans la région.
+
+
+## 10. Modèle détaillé de la cartographie
+
+**Site d'intervention :** identifiant, projet associé, nom du site, localité, secteur, statut, latitude nullable, longitude nullable, source de localisation, précision/méthode, date de mise à jour et auteur dans la cible technique.
+
+Les deux coordonnées doivent être renseignées ensemble. Latitude comprise entre −90 et 90 ; longitude comprise entre −180 et 180. Toute coordonnée doit être accompagnée d'une source et, si possible, d'une précision. Une localité textuelle ne permet pas de déduire automatiquement la position exacte d'un ouvrage ou d'un projet. Les points non géolocalisés restent dans le registre sans être placés sur la carte.
