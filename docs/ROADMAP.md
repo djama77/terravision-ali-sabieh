@@ -82,3 +82,12 @@ Disponibilité des données et documents ; désignation des correspondants ; aut
 - Source et précision de localisation documentées ; aucune coordonnée inventée ou déduite du nom d'une localité.
 - Carte de contexte intégrée ; les marqueurs dynamiques et les filtres géographiques sur carte restent à développer.
 - Données de démonstration fictives, non géolocalisées et conservées temporairement dans le navigateur.
+
+
+## Module 9 – Reporting régional : maquette intégrée
+- Page `/reporting` reliée au menu principal.
+- Filtres : période mensuelle/semestrielle/annuelle, axe PND, secteur, localité, institution, statut et recherche.
+- Maquette de synthèse, ventilation par axe, registre de suivi et panneau de qualité/validation.
+- Export CSV compatible Excel et impression navigateur vers PDF.
+- Limites explicites : données de démonstration fictives ; pas encore de consolidation intermodules, de stockage centralisé ni d'export XLSX natif.
+- Étape suivante : service de consolidation connecté à une base persistante, règles de calcul documentées, génération XLSX/PDF structurée et workflow de validation.
