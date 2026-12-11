@@ -64,7 +64,7 @@ Structurer les informations du portefeuille régional, faciliter la planificatio
 ## Architecture technique cible
 
 - Interface : Next.js, React, TypeScript.
-- Données et authentification : PostgreSQL / Supabase, après configuration sécurisée.
+- Base de données cible de test : Neon PostgreSQL (plan Free, environnement isolé, non créé automatiquement). La référence SQL historique Supabase reste inchangée ; une migration Neon dédiée et une authentification doivent être préparées avant toute connexion applicative.
 - Cartographie : Leaflet / OpenStreetMap.
 - Visualisation : Recharts.
 - Versionnement : GitHub.
