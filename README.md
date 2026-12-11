@@ -140,3 +140,8 @@ Route : `/risques`. Le prototype permet de tenir un registre des risques et cont
 Route : `/indicateurs`. Le prototype permet de définir des indicateurs rattachés aux quatre axes du PND ADEEG 2025–2030, de préciser leur définition opérationnelle, niveau de résultat, unité, méthode, sens d'évolution, valeur de référence, cible, désagrégations, fréquence, responsable et source. Les observations sont ajoutées par période et conservées dans un historique avec date, source, justificatif, commentaire et état de traitement. Les valeurs de référence et cibles peuvent rester non renseignées ; la progression vers une cible n'est calculée que si les valeurs nécessaires et le sens d'évolution sont disponibles. Les exemples sont fictifs et l'état reste temporaire dans le navigateur, sans validation institutionnelle ni connexion à Supabase.
 
 - [Cartographie des projets](/cartographie) — registre géographique des sites, coordonnées sourcées et repérage de la zone. Le fond de carte est une vue de contexte ; les points ne sont pas encore superposés.
+
+
+## Module 9 – Reporting régional
+
+Le prototype `/reporting` présente une maquette de tableau de bord régional, des filtres par période, axe PND, secteur, localité, institution et état des données, une synthèse, une ventilation par axe, un registre filtré et un panneau de complétude/validation. Les fiches affichées sont fictives. À ce stade, les états des pages métiers sont indépendants : le reporting n'est donc pas encore une consolidation persistante intermodules. L'export CSV est disponible et s'ouvre dans Excel ; l'impression du navigateur permet une sortie PDF. La génération XLSX native, la consolidation Supabase et le workflow institutionnel sont des évolutions à réaliser.
