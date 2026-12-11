@@ -71,3 +71,13 @@ Le pilote ne peut être considéré comme prêt que lorsque :
 - un procès-verbal de validation du périmètre pilote est établi.
 
 Aucun résultat de test ne doit être déclaré réussi sans exécution réelle et preuve.
+
+
+## Module 9 – Reporting
+- Vérifier le filtrage combiné par période, axe, secteur, localité, institution, statut et recherche.
+- Vérifier que les compteurs correspondent exactement aux fiches filtrées.
+- Vérifier qu'une valeur absente reste affichée comme non renseignée et n'entre pas dans un calcul comme zéro.
+- Vérifier l'échappement CSV des guillemets, accents, séparateurs et retours à la ligne.
+- Vérifier l'impression PDF et la lisibilité des tableaux multipages.
+- Vérifier l'affichage mobile et les états sans résultat.
+- Avant mise en production : tester la consolidation depuis la base persistante, les droits d'accès, les statuts de validation, les instantanés et les exports XLSX/PDF natifs.
