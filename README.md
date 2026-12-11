@@ -61,6 +61,10 @@ Structurer les informations du portefeuille régional, faciliter la planificatio
 | [Feuille de route](docs/ROADMAP.md) | Phases de réalisation et priorités |
 | [Migration PostgreSQL initiale](supabase/migrations/001_initial_schema.sql) | Schéma de départ à examiner avant toute exécution |
 
+## Préparation de l'environnement Neon
+
+- [Guide Neon – environnement de test gratuit](docs/NEON-ENVIRONNEMENT-TEST.md) : création manuelle, garde-fous de coûts, configuration des secrets et étapes de validation. Aucun projet Neon n'est créé automatiquement.
+
 ## Architecture technique cible
 
 - Interface : Next.js, React, TypeScript.
