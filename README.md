@@ -74,6 +74,10 @@ Structurer les informations du portefeuille régional, faciliter la planificatio
 
 Le registre régional est accessible à `/projects`, la planification à `/planning`, la coordination institutionnelle à `/coordination` le suivi financier à `/finance` et le suivi physique à `/suivi-physique`. Ces interfaces proposent des démonstrations de saisie et de suivi, mais leurs opérations restent temporaires dans le navigateur et ne sont pas connectées à une base de données.
 
+## Module cartographie – prototype réalisé
+
+L'interface `/cartographie` propose un registre de sites rattachés à un projet, une localité, un secteur, un statut, des coordonnées facultatives, une source et une précision de localisation. Les coordonnées sont contrôlées dans leurs plages numériques et ne sont jamais préremplies artificiellement. Les exemples sont fictifs et non géolocalisés. Le fond cartographique de contexte est intégré, mais les marqueurs sur la carte nécessitent encore l'intégration d'un moteur cartographique dédié. Les fiches restent temporaires dans le navigateur.
+
 ## État actuel
 
 Le dépôt contient une première interface de démonstration et les documents de conception. Les données affichées dans l'interface sont fictives. La migration SQL est une base de conception : elle n'a pas été appliquée à une base Supabase. L'authentification réelle, les politiques RLS détaillées, les opérations CRUD connectées, les exports et la cartographie interactive restent à développer et tester.
@@ -134,3 +138,5 @@ Route : `/risques`. Le prototype permet de tenir un registre des risques et cont
 ## Module 7 – Indicateurs et suivi-évaluation
 
 Route : `/indicateurs`. Le prototype permet de définir des indicateurs rattachés aux quatre axes du PND ADEEG 2025–2030, de préciser leur définition opérationnelle, niveau de résultat, unité, méthode, sens d'évolution, valeur de référence, cible, désagrégations, fréquence, responsable et source. Les observations sont ajoutées par période et conservées dans un historique avec date, source, justificatif, commentaire et état de traitement. Les valeurs de référence et cibles peuvent rester non renseignées ; la progression vers une cible n'est calculée que si les valeurs nécessaires et le sens d'évolution sont disponibles. Les exemples sont fictifs et l'état reste temporaire dans le navigateur, sans validation institutionnelle ni connexion à Supabase.
+
+- [Cartographie des projets](/cartographie) — registre géographique des sites, coordonnées sourcées et repérage de la zone. Le fond de carte est une vue de contexte ; les points ne sont pas encore superposés.
