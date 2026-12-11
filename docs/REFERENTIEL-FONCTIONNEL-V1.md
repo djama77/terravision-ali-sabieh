@@ -120,3 +120,7 @@ L'interface `/indicateurs` permet de créer, modifier, rechercher et filtrer des
 
 ### Module 8 – Cartographie : prototype réalisé
 Le module `/cartographie` permet d'enregistrer un site d'intervention et de le rattacher à un projet, une localité, un secteur et un statut. La fiche peut contenir latitude, longitude, source et précision de localisation. Les coordonnées sont facultatives, mais lorsqu'elles sont renseignées, les deux valeurs sont requises et contrôlées dans les plages géographiques usuelles. La carte intégrée sert uniquement de vue de contexte ; les fiches ne sont pas encore représentées par des marqueurs sur la carte. Les exemples sont fictifs, sans coordonnées, et les données restent temporaires dans le navigateur.
+
+
+### Module 9 – Reporting régional
+Le module `/reporting` propose une maquette de restitution mensuelle, semestrielle et annuelle, avec filtres par axe du PND, secteur, localité, institution, période et statut de données. Il comprend une synthèse, une ventilation par axe, un registre consolidé de démonstration, un contrôle de complétude et un état de validation. Les données affichées sont explicitement fictives et ne sont pas agrégées depuis les pages métiers, dont les états restent locaux et indépendants dans cette version. Export CSV compatible Excel et impression navigateur vers PDF disponibles ; export XLSX natif et consolidation intermodules à développer.
