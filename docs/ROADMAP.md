@@ -74,3 +74,11 @@ Disponibilité des données et documents ; désignation des correspondants ; aut
 - Ajout d'observations datées par période, avec source, justificatif, commentaire et état de traitement ; historique conservé localement.
 - La progression vers une cible n'est calculée que si la référence, la cible, la dernière observation et le sens d'évolution sont connus et compatibles. Les valeurs manquantes ne sont jamais remplacées par zéro.
 - Les exemples sont fictifs ; les valeurs de référence et cibles réelles doivent être définies après diagnostic et validation documentaire. Persistance, authentification, audit et workflow institutionnel restent à développer.
+
+
+## Module 8 – Cartographie : prototype réalisé
+- Interface `/cartographie` avec registre des sites d'intervention, association à un projet, localité, secteur et statut.
+- Saisie facultative de latitude/longitude, avec contrôle des plages et obligation de fournir les deux coordonnées ensemble.
+- Source et précision de localisation documentées ; aucune coordonnée inventée ou déduite du nom d'une localité.
+- Carte de contexte intégrée ; les marqueurs dynamiques et les filtres géographiques sur carte restent à développer.
+- Données de démonstration fictives, non géolocalisées et conservées temporairement dans le navigateur.
