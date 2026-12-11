@@ -1,0 +1,45 @@
+"use client";
+
+import { useMemo, useState } from "react";
+import Link from "next/link";
+import { ArrowLeft, MapPinned, Plus, Search, Pencil, Trash2, X, ExternalLink, CircleAlert, MapPin } from "lucide-react";
+import styles from "./cartographie.module.css";
+
+type Site = { id:string; project:string; locality:string; siteName:string; latitude:string; longitude:string; source:string; precision:string; sector:string; status:string; updatedAt:string };
+const localities=["Ali-Sabieh-ville","Holl-Holl","Ali-Addé","Assamo","Localité rurale – à préciser","Autre – à préciser"];
+const initial:Site[]=[
+ {id:"SITE-DEMO-001",project:"Projet fictif de réhabilitation hydraulique",locality:"Assamo",siteName:"Site de démonstration – non géolocalisé",latitude:"",longitude:"",source:"Coordonnées non disponibles",precision:"Non renseignée",sector:"Eau",status:"En cours",updatedAt:""},
+ {id:"SITE-DEMO-002",project:"Projet fictif d'infrastructures scolaires",locality:"Holl-Holl",siteName:"Site de démonstration – non géolocalisé",latitude:"",longitude:"",source:"Coordonnées non disponibles",precision:"Non renseignée",sector:"Éducation",status:"À démarrer",updatedAt:""}
+];
+const empty=()=>({project:"",locality:localities[0],siteName:"",latitude:"",longitude:"",source:"",precision:"",sector:"",status:"À renseigner"});
+export default function CartographiePage(){
+ const [sites,setSites]=useState<Site[]>(initial),[query,setQuery]=useState(""),[locality,setLocality]=useState("Toutes les localités");
+ const [open,setOpen]=useState(false),[editing,setEditing]=useState<string|null>(null),[form,setForm]=useState(empty());
+ const visible=useMemo(()=>sites.filter(s=>(locality==="Toutes les localités"||s.locality===locality)&&(s.project+s.siteName+s.locality+s.sector).toLowerCase().includes(query.toLowerCase())),[sites,locality,query]);
+ const openNew=()=>{setEditing(null);setForm(empty());setOpen(true)};
+ const openEdit=(s:Site)=>{setEditing(s.id);setForm({project:s.project,locality:s.locality,siteName:s.siteName,latitude:s.latitude,longitude:s.longitude,source:s.source,precision:s.precision,sector:s.sector,status:s.status});setOpen(true)};
+ const save=()=>{const lat=form.latitude.trim(),lon=form.longitude.trim();if(!form.project.trim()||!form.siteName.trim()||!form.source.trim())return;if((lat&&!lon)||(!lat&&lon))return;if(lat&&(!Number.isFinite(Number(lat))||Number(lat)<-90||Number(lat)>90))return;if(lon&&(!Number.isFinite(Number(lon))||Number(lon)<-180||Number(lon)>180))return;const record:Site={...form,id:editing??"SITE-"+Date.now(),updatedAt:new Date().toISOString().slice(0,10)};setSites(old=>editing?old.map(s=>s.id===editing?record:s):[record,...old]);setOpen(false)};
+ const coordCount=sites.filter(s=>s.latitude!==""&&s.longitude!=="").length;
+ return <main className={styles.page}>
+  <header className={styles.header}><Link href="/" className={styles.back}><ArrowLeft size={17}/> Tableau de bord</Link><span className={styles.tag}>MODULE 08 · DÉMONSTRATION</span></header>
+  <div className={styles.heading}><div className={styles.icon}><MapPinned size={25}/></div><div><div className={styles.eyebrow}>TERRAVISION · ALI-SABIEH</div><h1>Cartographie des projets</h1><p>Repérage des sites d’intervention et documentation des coordonnées géographiques.</p></div><button className={styles.primary} onClick={openNew}><Plus size={17}/> Ajouter un site</button></div>
+  <div className={styles.notice}><CircleAlert size={18}/><span><b>Jeu de démonstration.</b> Les fiches initiales sont fictives. Aucune coordonnée n’est préremplie : une localisation ne peut être cartographiée qu’avec des coordonnées vérifiées, leur source et leur précision.</span></div>
+  <section className={styles.stats}><div><b>{sites.length}</b><span>Sites enregistrés</span></div><div><b>{coordCount}</b><span>Sites avec coordonnées</span></div><div><b>{sites.length-coordCount}</b><span>Géolocalisation à compléter</span></div></section>
+  <section className={styles.mapPanel}><div className={styles.panelTitle}><div><h2>Carte de contexte</h2><p>Vue générale de la zone de recherche – les fiches ne sont pas encore superposées à la carte.</p></div><a href="https://www.google.com/maps/search/?api=1&query=Ali-Sabieh%2C+Djibouti" target="_blank" rel="noreferrer">Ouvrir la carte <ExternalLink size={14}/></a></div><iframe title="Carte de contexte de la région d’Ali-Sabieh" src="https://www.google.com/maps?q=Ali-Sabieh%2C%20Djibouti&output=embed" loading="lazy" referrerPolicy="no-referrer-when-downgrade"/><div className={styles.mapFoot}>Fond cartographique fourni par Google Maps. Les points des projets seront affichés après intégration d’un moteur cartographique et validation des coordonnées.</div></section>
+  <section className={styles.listPanel}><div className={styles.panelTitle}><div><h2>Registre géographique des interventions</h2><p>Chaque site doit être rattaché à un projet et à une source de localisation.</p></div></div>
+   <div className={styles.filters}><div className={styles.search}><Search size={16}/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Rechercher un projet, un site, un secteur…"/></div><select value={locality} onChange={e=>setLocality(e.target.value)}><option>Toutes les localités</option>{localities.map(l=><option key={l}>{l}</option>)}</select></div>
+   <div className={styles.cards}>{visible.map(s=><article className={styles.site} key={s.id}><div className={styles.siteTop}><span className={styles.pin}><MapPin size={16}/></span><span className={styles.code}>{s.id}</span><div className={styles.actions}><button onClick={()=>openEdit(s)} aria-label="Modifier"><Pencil size={16}/></button><button onClick={()=>setSites(old=>old.filter(x=>x.id!==s.id))} aria-label="Supprimer"><Trash2 size={16}/></button></div></div><h3>{s.siteName}</h3><p className={styles.project}>{s.project}</p><div className={styles.details}><span>Localité</span><b>{s.locality}</b><span>Secteur</span><b>{s.sector||"Non renseigné"}</b><span>Coordonnées</span><b>{s.latitude&&s.longitude? s.latitude+", "+s.longitude:"Non renseignées"}</b><span>Source</span><b>{s.source}</b><span>Précision</span><b>{s.precision||"Non renseignée"}</b></div><div className={styles.siteFoot}>{s.latitude&&s.longitude?<a href={`https://www.google.com/maps?q=${encodeURIComponent(s.latitude+","+s.longitude)}`} target="_blank" rel="noreferrer">Voir la position <ExternalLink size={13}/></a>:<span className={styles.pending}>Géolocalisation à compléter</span>}</div></article>)}{visible.length===0&&<div className={styles.empty}>Aucun site ne correspond aux filtres.</div>}</div>
+  </section>
+  {open&&<div className={styles.overlay}><section className={styles.modal}><div className={styles.modalHead}><div><h2>{editing?"Modifier le site":"Ajouter un site d’intervention"}</h2><p>Les coordonnées sont facultatives, mais leur source est obligatoire.</p></div><button onClick={()=>setOpen(false)} aria-label="Fermer"><X/></button></div><div className={styles.form}>
+   <label>Projet associé *<input value={form.project} onChange={e=>setForm(f=>({...f,project:e.target.value}))} placeholder="Intitulé du projet"/></label>
+   <label>Nom du site *<input value={form.siteName} onChange={e=>setForm(f=>({...f,siteName:e.target.value}))} placeholder="Ouvrage, école, site…"/></label>
+   <label>Localité<select value={form.locality} onChange={e=>setForm(f=>({...f,locality:e.target.value}))}>{localities.map(l=><option key={l}>{l}</option>)}</select></label>
+   <label>Secteur<input value={form.sector} onChange={e=>setForm(f=>({...f,sector:e.target.value}))} placeholder="Eau, santé, éducation…"/></label>
+   <div className={styles.two}><label>Latitude<input value={form.latitude} onChange={e=>setForm(f=>({...f,latitude:e.target.value}))} placeholder="Ex. coordonnée vérifiée"/></label><label>Longitude<input value={form.longitude} onChange={e=>setForm(f=>({...f,longitude:e.target.value}))} placeholder="Ex. coordonnée vérifiée"/></label></div>
+   <label>Source des coordonnées / localisation *<input value={form.source} onChange={e=>setForm(f=>({...f,source:e.target.value}))} placeholder="GPS, relevé officiel, document…"/></label>
+   <label>Précision ou méthode<input value={form.precision} onChange={e=>setForm(f=>({...f,precision:e.target.value}))} placeholder="Précision GPS, échelle, méthode…"/></label>
+   <label>Statut<input value={form.status} onChange={e=>setForm(f=>({...f,status:e.target.value}))} placeholder="En cours, achevé…"/></label>
+  </div><div className={styles.modalFoot}><button className={styles.cancel} onClick={()=>setOpen(false)}>Annuler</button><button className={styles.primary} onClick={save}>Enregistrer la fiche</button></div><p className={styles.help}>Champs obligatoires : projet, site et source. La latitude doit être comprise entre −90 et 90 ; la longitude entre −180 et 180. Les deux coordonnées doivent être fournies ensemble.</p></section></div>}
+  <footer className={styles.footer}>TERRAVISION · Module cartographie · Prototype local, sans connexion à une base de données.</footer>
+ </main>
+}
